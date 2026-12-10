@@ -38,7 +38,12 @@ Long term: notes as claims with dates, so it can answer *"what did I believe on 
 
 ## 💼 Freelance
 
-### Website backend for a wellness business
+### Website + admin panel for a luxury travel company (in progress)
+Rebuilding their site: the website and the staff admin panel live in one app (Payload CMS inside Next.js), staff get roles, and URLs carry a language prefix from day one. Enquiries can't get lost: each one is saved first, then emails and the HubSpot sync run with retries, with idempotency keys so nothing sends twice. Soft launch end of December.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat-square&logo=payloadcms&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+### Website backend for a wellness business (live)
 Took the site from "contact form" to a real lead pipeline: enquiries saved to Postgres, emailed to the team, synced to HubSpot with UTM tracking, plus privacy-safe analytics. Also gave it its first CI pipeline and a deploy gate that blocks releases when a database migration is missing. Went from zero tests to 90+.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloud Build](https://img.shields.io/badge/Cloud_Build-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
